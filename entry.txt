@@ -1,0 +1,1 @@
+Before responding: verify all APIs against official docs, run tests for code changes, list unconfirmed assumptions, do not add unrequested features.
